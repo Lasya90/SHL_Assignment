@@ -1,0 +1,6 @@
+name,description,test_type,url,skills
+OPQ32r,Personality assessment for workplace behavior,P,https://www.shl.com/opq32r,leadership;teamwork;communication
+Java 8 Assessment,Java backend coding test,K,https://www.shl.com/java8,java;backend;api;coding
+Python 3 Test,Python backend and data processing,K,https://www.shl.com/python3,python;backend;api;data
+GSA,General cognitive ability test,K,https://www.shl.com/gsa,problem-solving;logic;aptitude
+Communication Skills Test,English communication evaluation,S,https://www.shl.com/communication,communication;english;writing
